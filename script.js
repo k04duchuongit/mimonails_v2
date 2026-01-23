@@ -155,7 +155,7 @@ function initBookingForm() {
   const showHint = (text, isError = false) => {
     if (!hint) return;
     hint.textContent = text;
-    hint.style.color = isError ? 'rgba(132,7,21,.92)' : 'rgba(28,12,17,.62)';
+    hint.style.color = isError ? 'rgba(188,170,142,.92)' : 'rgba(28,12,17,.62)';
   };
 
   form.addEventListener('submit', async (e) => {

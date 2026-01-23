@@ -1,479 +1,589 @@
 <!doctype html>
 <html lang="vi">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#fff7f8" />
-    <meta
-      name="description"
-      content="MimoNails - Tiệm nail sang trọng, sạch sẽ, thiết kế theo yêu cầu. Đặt lịch nhanh, ưu đãi mỗi tuần."
-    />
-    <title>MimoNails | Nail Studio</title>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="./styles.css" />
-  </head>
-  <body>
-    <a class="skip-link" href="#main">Bỏ qua điều hướng</a>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f5f0e0" />
+  <meta name="description"
+    content="MimoNails - Tiệm nail sang trọng, sạch sẽ, thiết kế theo yêu cầu. Đặt lịch nhanh, ưu đãi mỗi tuần." />
+  <title>MimoNails | Nail Studio</title>
 
-    <header class="header" data-header>
-      <div class="container header__inner">
-        <a class="brand" href="#top" aria-label="MimoNails - về đầu trang">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Bỏ qua điều hướng</a>
+
+  <header class="header" data-header>
+    <div class="container header__inner">
+      <a class="brand" href="#top" aria-label="MimoNails - về đầu trang">
+        <img src="assets/images/base/logo.png" alt="">
+      </a>
+
+      <nav class="nav" aria-label="Điều hướng chính" data-nav>
+        <a class="nav__link" href="#services">Dịch vụ</a>
+        <a class="nav__link" href="#pricing">Bảng giá</a>
+        <a class="nav__link" href="#gallery">Mẫu nail</a>
+        <a class="nav__link" href="#reviews">Đánh giá</a>
+        <a class="nav__link" href="#booking">Đặt lịch</a>
+        <a class="nav__link" href="#contact">Liên hệ</a>
+      </nav>
+
+      <div class="header__actions">
+        <a class="btn btn--ghost btn--sm"
+          href="https://www.fresha.com/de/a/mimonails-luzern-luzern-eisengasse-13-bm2z9f3n/all-offer?menu=true&pId=337347">Đặt
+          lịch</a>
+        <button class="icon-btn" type="button" data-menu-btn aria-label="Mở menu">
+          <span class="icon-btn__bar" aria-hidden="true"></span>
+          <span class="icon-btn__bar" aria-hidden="true"></span>
+          <span class="icon-btn__bar" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="top" class="hero">
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <p class="badge">
+            <span class="badge__dot" aria-hidden="true"></span>
+            Sạch sẽ • Khử khuẩn • Tỉ mỉ từng nét
+          </p>
+          <h1 class="hero__title">
+            Nail xinh theo phong cách của bạn — <span class="grad">MimoNails</span>
+          </h1>
+          <p class="hero__desc">
+            Thiết kế nail theo yêu cầu, cập nhật trend liên tục. Quy trình chuẩn sạch, dụng cụ
+            khử khuẩn. Đặt lịch nhanh, làm đúng giờ.
+          </p>
+
+          <div class="hero__cta">
+            <a class="btn btn--primary"
+              href="https://www.fresha.com/de/a/mimonails-luzern-luzern-eisengasse-13-bm2z9f3n/all-offer?menu=true&pId=337347">Đặt
+              lịch ngay</a>
+            <a class="btn btn--ghost" href="#gallery">Xem mẫu nail</a>
+          </div>
+
+          <div class="hero__meta">
+            <div class="meta-card">
+              <div class="meta-card__kpi">4.9/5</div>
+              <div class="meta-card__txt">Đánh giá khách hàng</div>
+            </div>
+            <div class="meta-card">
+              <div class="meta-card__kpi">+200</div>
+              <div class="meta-card__txt">Mẫu thiết kế</div>
+            </div>
+            <div class="meta-card">
+              <div class="meta-card__kpi">15–60'</div>
+              <div class="meta-card__txt">Tùy dịch vụ</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual" aria-label="Ảnh minh hoạ studio">
+          <div class="hero-card hero-card--a" aria-hidden="true">
+            <img src="assets/images/shop/shop1.jpg" alt="">
+          </div>
+          <div class="hero-card hero-card--b" aria-hidden="true">
+            <img src="assets/images/products/mmn10.jpeg" alt="">
+          </div>
+          <div class="hero-card hero-card--c" aria-hidden="true">
+            <img src="assets/images/products/mmn10.jpeg" alt="">
+          </div>
+          <div class="hero__glass">
+            <div class="hero__glass-title">Ưu đãi trong tuần</div>
+            <div class="hero__glass-row">
+              <span class="pill">-15% Gel polish</span>
+              <span class="pill">Tặng đá/nhũ</span>
+            </div>
+            <p class="hero__glass-note">
+              *Ưu đãi có thể thay đổi theo ngày. Nhắn tin để nhận mã.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">Dịch vụ nổi bật</h2>
+          <p class="section__desc">
+            Từ basic đến luxury — chọn gói phù hợp, hoặc gửi ảnh mẫu để MimoNails tư vấn.
+          </p>
+        </div>
+
+        <div class="grid grid--3">
+          <article class="card">
+            <h3 class="card__title">Sơn gel / Gel polish</h3>
+            <p class="card__desc">
+              Lên màu mịn, bền đẹp. Nhiều tone hot: nude, mocha, ombré, jelly.
+            </p>
+            <ul class="list">
+              <li>Không bong tróc nhanh</li>
+              <li>Phù hợp đi làm/đi chơi</li>
+              <li>Thời gian: 30–45'</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3 class="card__title">Design / Vẽ & đính đá</h3>
+            <p class="card__desc">
+              Vẽ tay, đính đá, charm, nhũ, cat-eye — tinh tế hoặc nổi bật theo yêu cầu.
+            </p>
+            <ul class="list">
+              <li>Thiết kế theo ảnh mẫu</li>
+              <li>Chọn mức độ “bling”</li>
+              <li>Thời gian: 45–60+'</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3 class="card__title">Chăm sóc móng</h3>
+            <p class="card__desc">
+              Cắt da, làm sạch, dưỡng phục hồi — giúp móng khoẻ, form gọn đẹp.
+            </p>
+            <ul class="list">
+              <li>Quy trình sạch chuẩn salon</li>
+              <li>Dưỡng ẩm, massage nhẹ</li>
+              <li>Thời gian: 15–30'</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section section--alt">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">Bảng giá tham khảo</h2>
+          <p class="section__desc">
+            Giá có thể thay đổi theo độ dài móng & mức độ thiết kế. Bạn gửi mẫu, tụi mình báo giá
+            trước khi làm.
+          </p>
+        </div>
+
+        <div class="pricing">
+          <div class="price-card">
+            <div class="price-card__top">
+              <h3 class="price-card__title">Manicure</h3>
+              <p class="price-card__sub">Gọn nhẹ, sang</p>
+            </div>
+            <div class="price-card__price">
+              <span class="price-card__from">từ</span>
+              <span class="price-card__num">129k</span>
+            </div>
+            <div class="price-card__list-wrapper">
+              <ul class="list list--check">
+                <li>
+                  <span class="list__item-name">Classic Manicure</span>
+                  <span class="list__item-price">45 CHF</span>
+                </li>
+                <li>
+                  <span class="list__item-name">With Color</span>
+                  <span class="list__item-price">60 CHF</span>
+                </li>
+                <li>
+                  <span class="list__item-name">French</span>
+                  <span class="list__item-price">+5 CHF</span>
+                </li>
+              </ul>
+            </div>
+            <a class="btn btn--ghost btn--full" href="#booking">Chọn Basic</a>
+          </div>
+
+
+          <div class="price-card price-card--featured">
+            <div class="price-card__top">
+              <h3 class="price-card__title">Pedicure</h3>
+              <p class="price-card__sub">Đúng trend, nổi bật</p>
+            </div>
+            <div class="price-card__price">
+              <span class="price-card__from">từ</span>
+              <span class="price-card__num">199k</span>
+            </div>
+            <div class="price-card__list-wrapper">
+              <ul class="list list--check">
+                <li>
+                  <span class="list__item-name">Classic Pedicure</span>
+                  <span class="list__item-price">60 CHF</span>
+                </li>
+                <li>
+                  <span class="list__item-name">With Color Shellac</span>
+                  <span class="list__item-price">85 CHF</span>
+                </li>
+                <li>
+                  <span class="list__item-name">Care + Acrylic/Gel</span>
+                  <span class="list__item-price">130 CHF</span>
+                </li>
+                <li>
+                  <span class="list__item-name">Color Set Only</span>
+                  <span class="list__item-price">60 CHF</span>
+                </li>
+                <li>
+                  <span class="list__item-name">French</span>
+                  <span class="list__item-price">+5 CHF</span>
+                </li>
+                <li>
+                  <span class="list__item-name">Peel Callus</span>
+                  <span class="list__item-price">+10 CHF</span>
+                </li>
+              </ul>
+            </div>
+            <a class="btn btn--primary btn--full" href="#booking">Chọn Trend</a>
+          </div>
+
+          <div class="price-card">
+            <div class="price-card__top">
+              <h3 class="price-card__title">Acrylic/Gel</h3>
+              <p class="price-card__sub">Design theo mẫu</p>
+            </div>
+            <div class="price-card__price">
+              <span class="price-card__from">từ</span>
+              <span class="price-card__num">299k</span>
+            </div>
+            <div class="price-card__list-wrapper">
+              <ul class="list list--check">
+                <li>
+                  <span class="list__item-name">Classic (New Set)</span>
+                  <span class="list__item-price">80 CHF</span>
+                </li>
+                <li>
+                  <span class="list__item-name">Classic (Refill)</span>
+                  <span class="list__item-price">75 CHF</span>
+                </li>
+                <li>
+                  <span class="list__item-name">With Color</span>
+                  <span class="list__item-price">+5 CHF</span>
+                </li>
+                <li>
+                  <span class="list__item-name">Babyboomer</span>
+                  <span class="list__item-price">+10 CHF</span>
+                </li>
+                <li>
+                  <span class="list__item-name">French</span>
+                  <span class="list__item-price">+15 CHF</span>
+                </li>
+              </ul>
+            </div>
+            <a class="btn btn--ghost btn--full" href="#booking">Chọn Luxury</a>
+          </div>
+
+          <div class="price-card">
+            <div class="price-card__top">
+              <h3 class="price-card__title">Extra</h3>
+              <p class="price-card__sub">Cao cấp, độc đáo</p>
+            </div>
+            <div class="price-card__price">
+              <span class="price-card__from">từ</span>
+              <span class="price-card__num">399k</span>
+            </div>
+            <div class="price-card__list-wrapper">
+              <ul class="list list--check">
+                <li>
+                  <span class="list__item-name">Remove Acrylic/Gel</span>
+                  <span class="list__item-price">25 CHF</span>
+                </li>
+                <li>
+                  <span class="list__item-name">Remove Shellac</span>
+                  <span class="list__item-price">20 CHF</span>
+                </li>
+                <li>
+                  <span class="list__item-name">Extra Long</span>
+                  <span class="list__item-price">From 5 CHF</span>
+                </li>
+                <li>
+                  <span class="list__item-name">Design</span>
+                  <span class="list__item-price">From 3 CHF/finger</span>
+                </li>
+                <li>
+                  <span class="list__item-name">Repair</span>
+                  <span class="list__item-price">10 CHF/finger</span>
+                </li>
+                <li>
+                  <span class="list__item-name">Repair with Refill</span>
+                  <span class="list__item-price">From 2 CHF</span>
+                </li>
+                <li>
+                  <span class="list__item-name">Change Color</span>
+                  <span class="list__item-price">40 CHF</span>
+                </li>
+                <li>
+                  <span class="list__item-name">Change Shape</span>
+                  <span class="list__item-price">5 CHF</span>
+                </li>
+              </ul>
+            </div>
+            <a class="btn btn--ghost btn--full" href="#booking">Chọn Premium</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="section">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">Mẫu nail nổi bật</h2>
+          <p class="section__desc">
+            Gallery dùng ảnh placeholder sẵn. Khi có ảnh thật, bạn chỉ cần thay các khối bên dưới
+            bằng ảnh của tiệm.
+          </p>
+        </div>
+
+        <div class="gallery" data-gallery>
+          <button class="chip is-active" type="button" data-filter="all">Tất cả</button>
+          <button class="chip" type="button" data-filter="nude">Nude</button>
+          <button class="chip" type="button" data-filter="jelly">Jelly</button>
+          <button class="chip" type="button" data-filter="bling">Bling</button>
+          <button class="chip" type="button" data-filter="ombre">Ombré</button>
+        </div>
+
+        <div class="masonry" data-masonry>
+          <div class="shot" data-tags="nude">
+            <div class="shot__ph shot__ph--1" aria-label="Mẫu nude" role="img">
+              <img src="assets/images/products/mmn10.jpeg" alt="">
+            </div>
+            <div class="shot__cap">Nude clean — đi làm</div>
+          </div>
+          <div class="shot" data-tags="jelly,ombre">
+            <div class="shot__ph shot__ph--2" aria-label="Mẫu jelly ombré" role="img">
+              <img src="assets/images/products/mmn10.jpeg" alt="">
+            </div>
+            <div class="shot__cap">Jelly ombré</div>
+          </div>
+          <div class="shot" data-tags="bling">
+            <div class="shot__ph shot__ph--3" aria-label="Mẫu bling" role="img">
+              <img src="assets/images/products/mmn10.jpeg" alt="">
+            </div>
+            <div class="shot__cap">Bling nhẹ — sang</div>
+          </div>
+          <div class="shot" data-tags="ombre">
+            <div class="shot__ph shot__ph--4" aria-label="Mẫu ombré" role="img">
+              <img src="assets/images/products/mmn10.jpeg" alt="">
+            </div>
+            <div class="shot__cap">Ombré classic</div>
+          </div>
+          <div class="shot" data-tags="nude,jelly">
+            <div class="shot__ph shot__ph--5" aria-label="Mẫu nude jelly" role="img">
+              <img src="assets/images/products/mmn10.jpeg" alt="">
+            </div>
+            <div class="shot__cap">Nude jelly</div>
+          </div>
+          <div class="shot" data-tags="bling,jelly">
+            <div class="shot__ph shot__ph--6" aria-label="Mẫu jelly bling" role="img">
+              <img src="assets/images/products/mmn10.jpeg" alt="">
+            </div>
+            <div class="shot__cap">Jelly + charm</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews" class="section section--alt">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">Khách nói gì về MimoNails</h2>
+          <p class="section__desc">Một vài feedback mẫu (bạn có thể thay bằng feedback thật).</p>
+        </div>
+
+        <div class="grid grid--3">
+          <article class="quote">
+            <p class="quote__txt">
+              “Làm rất tỉ mỉ, màu lên đẹp. Mình gửi ảnh mẫu và ra đúng ý luôn.”
+            </p>
+            <div class="quote__meta">
+              <div class="avatar" aria-hidden="true">A</div>
+              <div>
+                <div class="quote__name">Anh Thư</div>
+                <div class="quote__stars" aria-label="5 sao">★★★★★</div>
+              </div>
+            </div>
+          </article>
+          <article class="quote">
+            <p class="quote__txt">
+              “Tiệm sạch, dụng cụ khử khuẩn. Làm xong bền, không bong.”
+            </p>
+            <div class="quote__meta">
+              <div class="avatar" aria-hidden="true">N</div>
+              <div>
+                <div class="quote__name">Ngọc</div>
+                <div class="quote__stars" aria-label="5 sao">★★★★★</div>
+              </div>
+            </div>
+          </article>
+          <article class="quote">
+            <p class="quote__txt">
+              “Đi đúng giờ, tư vấn phối màu hợp da. Sẽ quay lại!”
+            </p>
+            <div class="quote__meta">
+              <div class="avatar" aria-hidden="true">L</div>
+              <div>
+                <div class="quote__name">Linh</div>
+                <div class="quote__stars" aria-label="5 sao">★★★★★</div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="booking" class="section">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">Đặt lịch nhanh</h2>
+          <p class="section__desc">
+            Chọn cách đặt lịch phù hợp với bạn. Chúng tôi luôn sẵn sàng phục vụ bạn.
+          </p>
+        </div>
+
+        <div class="booking">
+          <div class="booking__actions">
+            <div class="booking__card">
+              <h3 class="booking__title">Đặt lịch ngay</h3>
+              <p class="booking__desc">Đặt lịch trực tiếp qua hệ thống của chúng tôi</p>
+              <a class="btn btn--primary btn--full"
+                href="https://www.fresha.com/de/a/mimonails-luzern-luzern-eisengasse-13-bm2z9f3n/all-offer?menu=true&pId=337347"
+                target="_blank" rel="noopener">Đặt lịch ngay</a>
+
+              <div class="divider"></div>
+
+              <h4 class="booking__subtitle">Hoặc đặt lịch qua</h4>
+              <div class="booking__social">
+                <a class="btn btn--ghost btn--full" href="https://instagram.com/yourpage" target="_blank"
+                  rel="noopener">
+                  <span>📷</span> Instagram
+                </a>
+                <a class="btn btn--ghost btn--full" href="https://facebook.com/yourpage" target="_blank" rel="noopener">
+                  <span>👤</span> Facebook
+                </a>
+                <a class="btn btn--ghost btn--full" href="https://tiktok.com/@yourpage" target="_blank" rel="noopener">
+                  <span>🎵</span> TikTok
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <aside class="aside">
+            <div class="aside__card">
+              <h3 class="aside__title">Giờ mở cửa</h3>
+
+              <div class="kv">
+                <div class="kv__k">Monday - Wednesday</div>
+                <div class="kv__v">9:00 AM - 7:00 PM</div>
+              </div>
+
+              <div class="kv">
+                <div class="kv__k">Thursday</div>
+                <div class="kv__v">9:00 AM - 9:00 PM</div>
+              </div>
+
+              <div class="kv">
+                <div class="kv__k">Friday</div>
+                <div class="kv__v">9:00 AM - 7:00 PM</div>
+              </div>
+
+              <div class="kv">
+                <div class="kv__k">Saturday</div>
+                <div class="kv__v">9:00 AM - 5:00 PM</div>
+              </div>
+
+              <div class="kv">
+                <div class="kv__k">Sunday</div>
+                <div class="kv__v">Closed</div>
+              </div>
+
+              <div class="divider"></div>
+              <h3 class="aside__title">Cam kết</h3>
+              <ul class="list list--check">
+                <li>Khử khuẩn dụng cụ</li>
+                <li>Tỉ mỉ, không làm đau</li>
+                <li>Bảo hành tuỳ dịch vụ</li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section--alt">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">Liên hệ</h2>
+          <p class="section__desc">
+            Bạn thay địa chỉ/số điện thoại/link mạng xã hội ở phần này cho đúng thông tin tiệm.
+          </p>
+        </div>
+
+        <div class="contact">
+          <div class="contact__card">
+            <div class="contact__row">
+              <div class="contact__k">Địa chỉ</div>
+              <div class="contact__v">Eisengasse 13, 6004 Luzern</div>
+            </div>
+            <div class="contact__row">
+              <div class="contact__k">Hotline</div>
+              <div class="contact__v">
+                <a href="tel:+41 44 599 27 89">+41 44 599 27 89</a>
+              </div>
+            </div>
+            <div class="contact__row">
+              <div class="contact__k">Instagram</div>
+              <div class="contact__v">
+                <a href="https://www.instagram.com/mimonails.lu" rel="noopener">@mimonails</a>
+              </div>
+            </div>
+            <div class="contact__row">
+              <div class="contact__k">Facebook</div>
+              <div class="contact__v">
+                <a href="https://www.facebook.com/mimonails.lu" rel="noopener">MimoNails</a>
+              </div>
+            </div>
+
+            <div class="contact__actions">
+              <a class="btn btn--primary"
+                href="https://www.fresha.com/de/a/mimonails-luzern-luzern-eisengasse-13-bm2z9f3n/all-offer?menu=true&pId=337347">Đặt
+                lịch</a>
+              <a class="btn btn--ghost" href="#services">Xem dịch vụ</a>
+            </div>
+          </div>
+
+          <div class="map">
+            <iframe title="Bản đồ Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.google.com/maps?q=Ho%20Chi%20Minh%20City&output=embed"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <div class="brand brand--footer">
           <span class="brand__mark" aria-hidden="true">M</span>
           <span class="brand__text">MimoNails</span>
-        </a>
-
-        <nav class="nav" aria-label="Điều hướng chính" data-nav>
-          <a class="nav__link" href="#services">Dịch vụ</a>
-          <a class="nav__link" href="#pricing">Bảng giá</a>
-          <a class="nav__link" href="#gallery">Mẫu nail</a>
-          <a class="nav__link" href="#reviews">Đánh giá</a>
-          <a class="nav__link" href="#booking">Đặt lịch</a>
-          <a class="nav__link" href="#contact">Liên hệ</a>
-        </nav>
-
-        <div class="header__actions">
-          <a class="btn btn--ghost btn--sm" href="#booking">Đặt lịch</a>
-          <button class="icon-btn" type="button" data-menu-btn aria-label="Mở menu">
-            <span class="icon-btn__bar" aria-hidden="true"></span>
-            <span class="icon-btn__bar" aria-hidden="true"></span>
-            <span class="icon-btn__bar" aria-hidden="true"></span>
-          </button>
         </div>
+        <p class="muted">© <span data-year></span> MimoNails. All rights reserved.</p>
       </div>
-    </header>
-
-    <main id="main">
-      <section id="top" class="hero">
-        <div class="container hero__inner">
-          <div class="hero__copy">
-            <p class="badge">
-              <span class="badge__dot" aria-hidden="true"></span>
-              Sạch sẽ • Khử khuẩn • Tỉ mỉ từng nét
-            </p>
-            <h1 class="hero__title">
-              Nail xinh theo phong cách của bạn — <span class="grad">MimoNails</span>
-            </h1>
-            <p class="hero__desc">
-              Thiết kế nail theo yêu cầu, cập nhật trend liên tục. Quy trình chuẩn sạch, dụng cụ
-              khử khuẩn. Đặt lịch nhanh, làm đúng giờ.
-            </p>
-
-            <div class="hero__cta">
-              <a class="btn btn--primary" href="#booking">Đặt lịch ngay</a>
-              <a class="btn btn--ghost" href="#gallery">Xem mẫu nail</a>
-            </div>
-
-            <div class="hero__meta">
-              <div class="meta-card">
-                <div class="meta-card__kpi">4.9/5</div>
-                <div class="meta-card__txt">Đánh giá khách hàng</div>
-              </div>
-              <div class="meta-card">
-                <div class="meta-card__kpi">+200</div>
-                <div class="meta-card__txt">Mẫu thiết kế</div>
-              </div>
-              <div class="meta-card">
-                <div class="meta-card__kpi">15–60'</div>
-                <div class="meta-card__txt">Tùy dịch vụ</div>
-              </div>
-            </div>
-          </div>
-
-          <div class="hero__visual" aria-label="Ảnh minh hoạ studio">
-            <div class="hero-card hero-card--a" aria-hidden="true"></div>
-            <div class="hero-card hero-card--b" aria-hidden="true"></div>
-            <div class="hero-card hero-card--c" aria-hidden="true"></div>
-            <div class="hero__glass">
-              <div class="hero__glass-title">Ưu đãi trong tuần</div>
-              <div class="hero__glass-row">
-                <span class="pill">-15% Gel polish</span>
-                <span class="pill">Tặng đá/nhũ</span>
-              </div>
-              <p class="hero__glass-note">
-                *Ưu đãi có thể thay đổi theo ngày. Nhắn tin để nhận mã.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="services" class="section">
-        <div class="container">
-          <div class="section__head">
-            <h2 class="section__title">Dịch vụ nổi bật</h2>
-            <p class="section__desc">
-              Từ basic đến luxury — chọn gói phù hợp, hoặc gửi ảnh mẫu để MimoNails tư vấn.
-            </p>
-          </div>
-
-          <div class="grid grid--3">
-            <article class="card">
-              <h3 class="card__title">Sơn gel / Gel polish</h3>
-              <p class="card__desc">
-                Lên màu mịn, bền đẹp. Nhiều tone hot: nude, mocha, ombré, jelly.
-              </p>
-              <ul class="list">
-                <li>Không bong tróc nhanh</li>
-                <li>Phù hợp đi làm/đi chơi</li>
-                <li>Thời gian: 30–45'</li>
-              </ul>
-            </article>
-
-            <article class="card">
-              <h3 class="card__title">Design / Vẽ & đính đá</h3>
-              <p class="card__desc">
-                Vẽ tay, đính đá, charm, nhũ, cat-eye — tinh tế hoặc nổi bật theo yêu cầu.
-              </p>
-              <ul class="list">
-                <li>Thiết kế theo ảnh mẫu</li>
-                <li>Chọn mức độ “bling”</li>
-                <li>Thời gian: 45–60+'</li>
-              </ul>
-            </article>
-
-            <article class="card">
-              <h3 class="card__title">Chăm sóc móng</h3>
-              <p class="card__desc">
-                Cắt da, làm sạch, dưỡng phục hồi — giúp móng khoẻ, form gọn đẹp.
-              </p>
-              <ul class="list">
-                <li>Quy trình sạch chuẩn salon</li>
-                <li>Dưỡng ẩm, massage nhẹ</li>
-                <li>Thời gian: 15–30'</li>
-              </ul>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section id="pricing" class="section section--alt">
-        <div class="container">
-          <div class="section__head">
-            <h2 class="section__title">Bảng giá tham khảo</h2>
-            <p class="section__desc">
-              Giá có thể thay đổi theo độ dài móng & mức độ thiết kế. Bạn gửi mẫu, tụi mình báo giá
-              trước khi làm.
-            </p>
-          </div>
-
-          <div class="pricing">
-            <div class="price-card">
-              <div class="price-card__top">
-                <h3 class="price-card__title">Basic</h3>
-                <p class="price-card__sub">Gọn nhẹ, sang</p>
-              </div>
-              <div class="price-card__price">
-                <span class="price-card__from">từ</span>
-                <span class="price-card__num">129k</span>
-              </div>
-              <ul class="list list--check">
-                <li>Cắt da + dũa form</li>
-                <li>Sơn gel 1 màu</li>
-                <li>Dưỡng móng</li>
-              </ul>
-              <a class="btn btn--ghost btn--full" href="#booking">Chọn Basic</a>
-            </div>
-
-            <div class="price-card price-card--featured">
-              <div class="price-card__tag">Bán chạy</div>
-              <div class="price-card__top">
-                <h3 class="price-card__title">Trend</h3>
-                <p class="price-card__sub">Đúng trend, nổi bật</p>
-              </div>
-              <div class="price-card__price">
-                <span class="price-card__from">từ</span>
-                <span class="price-card__num">199k</span>
-              </div>
-              <ul class="list list--check">
-                <li>Gel + ombré / jelly</li>
-                <li>Đính nhũ/đá nhẹ 2–4 móng</li>
-                <li>Tư vấn phối màu</li>
-              </ul>
-              <a class="btn btn--primary btn--full" href="#booking">Chọn Trend</a>
-            </div>
-
-            <div class="price-card">
-              <div class="price-card__top">
-                <h3 class="price-card__title">Luxury</h3>
-                <p class="price-card__sub">Design theo mẫu</p>
-              </div>
-              <div class="price-card__price">
-                <span class="price-card__from">từ</span>
-                <span class="price-card__num">299k</span>
-              </div>
-              <ul class="list list--check">
-                <li>Vẽ tay/3D tuỳ mức</li>
-                <li>Charm/đá/nhũ theo yêu cầu</li>
-                <li>Báo giá rõ trước khi làm</li>
-              </ul>
-              <a class="btn btn--ghost btn--full" href="#booking">Chọn Luxury</a>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="gallery" class="section">
-        <div class="container">
-          <div class="section__head">
-            <h2 class="section__title">Mẫu nail nổi bật</h2>
-            <p class="section__desc">
-              Gallery dùng ảnh placeholder sẵn. Khi có ảnh thật, bạn chỉ cần thay các khối bên dưới
-              bằng ảnh của tiệm.
-            </p>
-          </div>
-
-          <div class="gallery" data-gallery>
-            <button class="chip is-active" type="button" data-filter="all">Tất cả</button>
-            <button class="chip" type="button" data-filter="nude">Nude</button>
-            <button class="chip" type="button" data-filter="jelly">Jelly</button>
-            <button class="chip" type="button" data-filter="bling">Bling</button>
-            <button class="chip" type="button" data-filter="ombre">Ombré</button>
-          </div>
-
-          <div class="masonry" data-masonry>
-            <figure class="shot" data-tags="nude">
-              <div class="shot__ph shot__ph--1" aria-label="Mẫu nude" role="img"></div>
-              <figcaption class="shot__cap">Nude clean — đi làm</figcaption>
-            </figure>
-            <figure class="shot" data-tags="jelly,ombre">
-              <div class="shot__ph shot__ph--2" aria-label="Mẫu jelly ombré" role="img"></div>
-              <figcaption class="shot__cap">Jelly ombré</figcaption>
-            </figure>
-            <figure class="shot" data-tags="bling">
-              <div class="shot__ph shot__ph--3" aria-label="Mẫu bling" role="img"></div>
-              <figcaption class="shot__cap">Bling nhẹ — sang</figcaption>
-            </figure>
-            <figure class="shot" data-tags="ombre">
-              <div class="shot__ph shot__ph--4" aria-label="Mẫu ombré" role="img"></div>
-              <figcaption class="shot__cap">Ombré classic</figcaption>
-            </figure>
-            <figure class="shot" data-tags="nude,jelly">
-              <div class="shot__ph shot__ph--5" aria-label="Mẫu nude jelly" role="img"></div>
-              <figcaption class="shot__cap">Nude jelly</figcaption>
-            </figure>
-            <figure class="shot" data-tags="bling,jelly">
-              <div class="shot__ph shot__ph--6" aria-label="Mẫu jelly bling" role="img"></div>
-              <figcaption class="shot__cap">Jelly + charm</figcaption>
-            </figure>
-          </div>
-        </div>
-      </section>
-
-      <section id="reviews" class="section section--alt">
-        <div class="container">
-          <div class="section__head">
-            <h2 class="section__title">Khách nói gì về MimoNails</h2>
-            <p class="section__desc">Một vài feedback mẫu (bạn có thể thay bằng feedback thật).</p>
-          </div>
-
-          <div class="grid grid--3">
-            <article class="quote">
-              <p class="quote__txt">
-                “Làm rất tỉ mỉ, màu lên đẹp. Mình gửi ảnh mẫu và ra đúng ý luôn.”
-              </p>
-              <div class="quote__meta">
-                <div class="avatar" aria-hidden="true">A</div>
-                <div>
-                  <div class="quote__name">Anh Thư</div>
-                  <div class="quote__stars" aria-label="5 sao">★★★★★</div>
-                </div>
-              </div>
-            </article>
-            <article class="quote">
-              <p class="quote__txt">
-                “Tiệm sạch, dụng cụ khử khuẩn. Làm xong bền, không bong.”
-              </p>
-              <div class="quote__meta">
-                <div class="avatar" aria-hidden="true">N</div>
-                <div>
-                  <div class="quote__name">Ngọc</div>
-                  <div class="quote__stars" aria-label="5 sao">★★★★★</div>
-                </div>
-              </div>
-            </article>
-            <article class="quote">
-              <p class="quote__txt">
-                “Đi đúng giờ, tư vấn phối màu hợp da. Sẽ quay lại!”
-              </p>
-              <div class="quote__meta">
-                <div class="avatar" aria-hidden="true">L</div>
-                <div>
-                  <div class="quote__name">Linh</div>
-                  <div class="quote__stars" aria-label="5 sao">★★★★★</div>
-                </div>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section id="booking" class="section">
-        <div class="container">
-          <div class="section__head">
-            <h2 class="section__title">Đặt lịch nhanh</h2>
-            <p class="section__desc">
-              Điền form để lưu thông tin. Khi bạn bấm “Tạo tin nhắn”, website sẽ mở sẵn nội dung để
-              bạn gửi qua Zalo/Facebook/WhatsApp (tuỳ bạn chọn).
-            </p>
-          </div>
-
-          <div class="booking">
-            <form class="form" data-booking-form>
-              <div class="form__row">
-                <label class="label">
-                  <span>Họ tên</span>
-                  <input class="input" name="name" autocomplete="name" placeholder="Ví dụ: Minh Anh" required />
-                </label>
-                <label class="label">
-                  <span>Số điện thoại</span>
-                  <input class="input" name="phone" autocomplete="tel" inputmode="tel" placeholder="090..." required />
-                </label>
-              </div>
-
-              <div class="form__row">
-                <label class="label">
-                  <span>Dịch vụ</span>
-                  <select class="input" name="service" required>
-                    <option value="Sơn gel 1 màu">Sơn gel 1 màu</option>
-                    <option value="Design / vẽ & đính đá">Design / vẽ & đính đá</option>
-                    <option value="Chăm sóc móng">Chăm sóc móng</option>
-                    <option value="Tư vấn theo ảnh mẫu">Tư vấn theo ảnh mẫu</option>
-                  </select>
-                </label>
-                <label class="label">
-                  <span>Ngày & giờ</span>
-                  <input class="input" type="datetime-local" name="datetime" required />
-                </label>
-              </div>
-
-              <label class="label">
-                <span>Ghi chú (tuỳ chọn)</span>
-                <textarea class="input textarea" name="note" rows="4" placeholder="Ví dụ: móng dài vừa, tone nude, đính đá nhẹ 2 móng..."></textarea>
-              </label>
-
-              <div class="form__actions">
-                <button class="btn btn--primary" type="submit">Tạo tin nhắn</button>
-                <button class="btn btn--ghost" type="button" data-copy>Copy nội dung</button>
-              </div>
-
-              <div class="form__hint" aria-live="polite" data-form-hint></div>
-
-              <div class="form__channels">
-                <a class="btn btn--ghost btn--sm" data-channel="zalo" href="#" rel="noopener">Gửi Zalo</a>
-                <a class="btn btn--ghost btn--sm" data-channel="messenger" href="#" rel="noopener">Gửi Facebook</a>
-                <a class="btn btn--ghost btn--sm" data-channel="whatsapp" href="#" rel="noopener">Gửi WhatsApp</a>
-              </div>
-              <p class="muted">
-                *Bạn cần cập nhật link Zalo/Facebook/WhatsApp trong `script.js` (mình đã để chỗ thay).
-              </p>
-            </form>
-
-            <aside class="aside">
-              <div class="aside__card">
-                <h3 class="aside__title">Giờ mở cửa</h3>
-                <div class="kv">
-                  <div class="kv__k">T2–T6</div>
-                  <div class="kv__v">09:00 – 20:00</div>
-                </div>
-                <div class="kv">
-                  <div class="kv__k">T7–CN</div>
-                  <div class="kv__v">09:00 – 21:00</div>
-                </div>
-                <div class="divider"></div>
-                <h3 class="aside__title">Cam kết</h3>
-                <ul class="list list--check">
-                  <li>Khử khuẩn dụng cụ</li>
-                  <li>Tỉ mỉ, không làm đau</li>
-                  <li>Bảo hành tuỳ dịch vụ</li>
-                </ul>
-              </div>
-            </aside>
-          </div>
-        </div>
-      </section>
-
-      <section id="contact" class="section section--alt">
-        <div class="container">
-          <div class="section__head">
-            <h2 class="section__title">Liên hệ</h2>
-            <p class="section__desc">
-              Bạn thay địa chỉ/số điện thoại/link mạng xã hội ở phần này cho đúng thông tin tiệm.
-            </p>
-          </div>
-
-          <div class="contact">
-            <div class="contact__card">
-              <div class="contact__row">
-                <div class="contact__k">Địa chỉ</div>
-                <div class="contact__v">Số 123, Đường ABC, Quận XYZ, TP.HCM</div>
-              </div>
-              <div class="contact__row">
-                <div class="contact__k">Hotline</div>
-                <div class="contact__v">
-                  <a href="tel:0900000000">0900 000 000</a>
-                </div>
-              </div>
-              <div class="contact__row">
-                <div class="contact__k">Instagram</div>
-                <div class="contact__v">
-                  <a href="#" rel="noopener">@mimonails</a>
-                </div>
-              </div>
-              <div class="contact__row">
-                <div class="contact__k">Facebook</div>
-                <div class="contact__v">
-                  <a href="#" rel="noopener">MimoNails</a>
-                </div>
-              </div>
-
-              <div class="contact__actions">
-                <a class="btn btn--primary" href="#booking">Đặt lịch</a>
-                <a class="btn btn--ghost" href="#services">Xem dịch vụ</a>
-              </div>
-            </div>
-
-            <div class="map">
-              <iframe
-                title="Bản đồ Google Maps"
-                loading="lazy"
-                referrerpolicy="no-referrer-when-downgrade"
-                src="https://www.google.com/maps?q=Ho%20Chi%20Minh%20City&output=embed"
-              ></iframe>
-            </div>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer class="footer">
-      <div class="container footer__inner">
-        <div>
-          <div class="brand brand--footer">
-            <span class="brand__mark" aria-hidden="true">M</span>
-            <span class="brand__text">MimoNails</span>
-          </div>
-          <p class="muted">© <span data-year></span> MimoNails. All rights reserved.</p>
-        </div>
-        <div class="footer__links">
-          <a href="#services">Dịch vụ</a>
-          <a href="#pricing">Bảng giá</a>
-          <a href="#gallery">Mẫu nail</a>
-          <a href="#contact">Liên hệ</a>
-        </div>
+      <div class="footer__links">
+        <a href="#services">Dịch vụ</a>
+        <a href="#pricing">Bảng giá</a>
+        <a href="#gallery">Mẫu nail</a>
+        <a href="#contact">Liên hệ</a>
       </div>
-    </footer>
+    </div>
+  </footer>
 
-    <button class="to-top" type="button" data-to-top aria-label="Lên đầu trang">
-      ↑
-    </button>
+  <button class="to-top" type="button" data-to-top aria-label="Lên đầu trang">
+    ↑
+  </button>
 
-    <script src="./script.js"></script>
-  </body>
+  <script src="./script.js"></script>
+</body>
+
 </html>
-
