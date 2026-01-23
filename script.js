@@ -95,6 +95,57 @@ function initGalleryFilter() {
   });
 }
 
+function initGalleryLightbox() {
+  const lightbox = $('[data-lightbox]');
+  const lightboxImg = $('[data-lightbox-img]');
+  const lightboxCaption = $('[data-lightbox-caption]');
+  const lightboxClose = $('[data-lightbox-close]');
+  const galleryItems = $$('[data-gallery-item]');
+
+  if (!lightbox || !lightboxImg || !lightboxCaption) return;
+
+  const openLightbox = (img, caption) => {
+    lightboxImg.src = img.src;
+    lightboxImg.alt = img.alt || '';
+    lightboxCaption.textContent = caption || img.alt || '';
+    lightbox.classList.add('is-open');
+    document.body.classList.add('no-scroll');
+  };
+
+  const closeLightbox = () => {
+    lightbox.classList.remove('is-open');
+    document.body.classList.remove('no-scroll');
+  };
+
+  galleryItems.forEach((item) => {
+    const img = item.querySelector('[data-gallery-img]');
+    const caption = item.querySelector('.shot__cap');
+    
+    if (img) {
+      item.addEventListener('click', () => {
+        const captionText = caption ? caption.textContent.trim() : '';
+        openLightbox(img, captionText);
+      });
+    }
+  });
+
+  if (lightboxClose) {
+    lightboxClose.addEventListener('click', closeLightbox);
+  }
+
+  lightbox.addEventListener('click', (e) => {
+    if (e.target === lightbox) {
+      closeLightbox();
+    }
+  });
+
+  window.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && lightbox.classList.contains('is-open')) {
+      closeLightbox();
+    }
+  });
+}
+
 function formatDateTimeLocal(value) {
   // value format: "YYYY-MM-DDTHH:mm"
   if (!value) return '';
@@ -194,6 +245,7 @@ function init() {
   initMobileMenu();
   initToTop();
   initGalleryFilter();
+  initGalleryLightbox();
   initBookingForm();
 }
 
